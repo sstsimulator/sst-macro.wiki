@@ -1,1 +1,2 @@
+# Getting Started
 Because SST/macro requires Clang's libtooling for source-to-source transformations (and certain pieces of code must be kept in a separate GPL repository), it can take a bit of work to get all the pieces of an SST/macro development environment put together.  We list the steps required here and show how to do this through Spack (probably the simplest method).
