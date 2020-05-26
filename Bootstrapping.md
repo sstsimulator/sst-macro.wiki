@@ -19,7 +19,7 @@ This can take a long time (hours) as Spack needs to install numerous packages to
     * `spack compiler add`
     * `spack install llvm+clang@.0.1 %clang@9.0.1`
 * Build and install SST transports library. This will automatically build SST/macro as a dependency. Note the special modifiers to build a particular version of SST/macro.
-    * `spack install sst-transports ^sst-macro@devel~core+skeletonizer %clang@9.0.1`
+    * `spack install sst-transports ^sst-macro@develop~core+skeletonizer %clang@9.0.1`
 * Configure your project using `sstcc` and `sst++` as the compilers and pointing to simulator transport libraries
     * Run `spack find sst-macro` and `spack find sst-transports` to find the install prefixes of `sst++` and the simulator transport libraries.
     * Configure with `CXX=sst++ CC=sstcc` and the simulator transport libraries
